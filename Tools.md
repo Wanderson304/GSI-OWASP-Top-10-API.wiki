@@ -2,6 +2,7 @@
 
 [Projeto de segurança da API OWASP](https://owasp.org/www-project-api-security/) - Orientações de segurança para Construção de API<br>
 [OWASP Security Knowledge Framework (SKF)](https://owasp.org/www-project-security-knowledge-framework/) - Base de conhecimento e treinamento de código seguro <br>
+[OWASP CycloneDX](https://cyclonedx.org/) Identificação de Vunerabiliade<br>
 [OWASP Dependency-Track](https://owasp.org/www-project-dependency-track/) - Varredura de Vunerabilidade<br>
 
 [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools) - Analyze vulnerability in source code  <br>
