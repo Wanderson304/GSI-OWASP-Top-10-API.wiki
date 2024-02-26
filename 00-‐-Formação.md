@@ -8,8 +8,8 @@ Associado [Dev-NodeJS/Segurança](https://github.com/Wanderson304/Dev-NodeJS/wik
 Associado a [Segurança/Formação](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/1---A-Forma%C3%A7%C3%A3o) <br>
 
 01 - [OWASP Básico](https://cursos.alura.com.br/corp/owasp-basico-79151-p521327) <br>
-02 - [Segurança em Aplicações WEB](https://www.udemy.com/course/seguranca-em-aplicacoes-web/) <br>
-03 - [Entendendo API Web e seus Aspectos de Segurança Cibernética](https://www.youtube.com/watch?v=qHqmjvkHXzQ) <br>
-04 - [OWASP API Security Top 10](https://www.youtube.com/watch?v=B2FVJdlthag) <br>
+02 - [Entendendo API Web e seus Aspectos de Segurança Cibernética](https://www.youtube.com/watch?v=qHqmjvkHXzQ) <br>
+03 - [OWASP API Security Top 10](https://www.youtube.com/watch?v=B2FVJdlthag) <br>
+04 - [Segurança em Aplicações WEB](https://www.udemy.com/course/seguranca-em-aplicacoes-web/) <br>
 05 - [Autenticação, testes e segurança em Node.js](https://cursos.alura.com.br/formacao-avancando-nodejs) <br>
 
