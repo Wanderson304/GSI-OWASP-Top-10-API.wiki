@@ -13,7 +13,3 @@ Associado a [Segurança/Formação](https://github.com/Wanderson304/GSI-Gestao-d
 04 - [Segurança em Aplicações WEB](https://www.udemy.com/course/seguranca-em-aplicacoes-web/) <br>
 05 - [Autenticação, testes e segurança em Node.js](https://cursos.alura.com.br/formacao-avancando-nodejs) <br>
 
-**Formação Penteste** <br>
-
-[PENTEST DO ZERO AO PROFISSIONAL](https://solyd.com.br/cursos/pentest-do-zero-ao-profissional-v2024/?) <br>
-
