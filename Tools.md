@@ -4,6 +4,7 @@
 [OWASP Security Knowledge Framework (SKF)](https://owasp.org/www-project-security-knowledge-framework/) - Base de conhecimento e treinamento de código seguro <br>
 [OWASP CycloneDX](https://cyclonedx.org/) - Gerar SBOM (lista de Materiais de Softwares)<br>
 [OWASP Dependency-Track](https://owasp.org/www-project-dependency-track/) - Analisar arquivos SBOM (lista de Materiais de Softwares)<br>
+[OWASP ZAP](https://www.zaproxy.org/) - Automação de de monitoramento e varredura de API <br>
 
 [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools) - Analyze vulnerability in source code  <br>
 [Burp Suite](https://portswigger.net/burp/communitydownload) -  Tool de Pentest de API <br>
