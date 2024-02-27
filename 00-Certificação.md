@@ -5,8 +5,8 @@ _API Security_
 [Lista de certificações](https://www.apisecuniversity.com/#courses) <br>
 
 0 - [Cybersecurity Essentials (LFC108)](https://trainingportal.linuxfoundation.org/learn/dashboard) - [[OK]] <br>
-1 - [OWASP ® Top 10](https://trainingportal.linuxfoundation.org/learn/course/owasp-top-10-security-threats-skf100/course-introduction/course-information) - ... <br>
-2 - [OWASP API Security Top 10 and Beyond!](https://www.apisecuniversity.com/courses/owasp-api-security-top-10-and-beyond) <br>
+1 - [OWASP ® Top 10](https://trainingportal.linuxfoundation.org/learn/course/owasp-top-10-security-threats-skf100/course-introduction/course-information) - [[OK]] <br>
+2 - [OWASP API Security Top 10 and Beyond!](https://www.apisecuniversity.com/courses/owasp-api-security-top-10-and-beyond) - ... <br>
 
 3 - [API Security Fundamentals](https://www.apisecuniversity.com/courses/api-security-fundamentals) <br>
 4 - [API Gateway Security Best Practices](https://www.apisecuniversity.com/courses/api-gateway-best-practices) <br>
