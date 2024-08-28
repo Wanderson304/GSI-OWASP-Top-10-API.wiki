@@ -14,3 +14,7 @@ Associado a [Segurança/Formação](https://github.com/Wanderson304/GSI-Gestao-d
 04 - [OWASP Básico](https://cursos.alura.com.br/corp/owasp-basico-79151-p521327) - ...<br>
 05 - [Autenticação, testes e segurança em Node.js](https://cursos.alura.com.br/formacao-avancando-nodejs) <br>
 
+**Outros**
+
+[OWASP Top 10: vulnerabilidades mais comuns em Web Apps e como tornar seus projetos mais seguros](https://www.youtube.com/watch?v=3HSmlMb4o-s) <br>
+
