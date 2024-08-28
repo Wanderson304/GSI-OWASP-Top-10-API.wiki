@@ -17,4 +17,7 @@ Associado a [Segurança/Formação](https://github.com/Wanderson304/GSI-Gestao-d
 **Outros**
 
 [OWASP Top 10: vulnerabilidades mais comuns em Web Apps e como tornar seus projetos mais seguros](https://www.youtube.com/watch?v=3HSmlMb4o-s) <br>
+[OWASP + Testes de Vulnerabilidades em Web Apps: conhecendo o projeto Juice Shop](https://www.youtube.com/watch?v=zp6QMjgCbuM) - [[TOP]]<br>
+[OWASP Dependency-Check: analisando vulnerabilidades em packages e bibliotecas de suas aplicações](https://www.youtube.com/watch?v=zna1gDpKOCo) <br>
+[Segurança em APIs REST: alguns projetos e iniciativas úteis para implementar Back-Ends mais seguros!](https://www.youtube.com/watch?v=aG5lEI57x_w&t=98s)<br>
 
