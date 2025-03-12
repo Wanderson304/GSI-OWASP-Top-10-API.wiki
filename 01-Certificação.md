@@ -13,3 +13,5 @@ _API Security_
 5 - [Securing API Servers](https://www.apisecuniversity.com/courses/securing-api-servers) <br>
 6 - [API Penetration Testing Course](https://university.apisec.ai/offers/z9Hf6gCQ/checkout) <br>
 
+Siga para Penteste [Pentest](https://github.com/Wanderson304/GSI-OWASP-Top-10-API/wiki/Pentest) <br>
+
