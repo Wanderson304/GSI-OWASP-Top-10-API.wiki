@@ -22,3 +22,4 @@ Associado a [Certificação](https://github.com/Wanderson304/GSI-OWASP-Top-10-AP
 [OWASP Dependency-Check: analisando vulnerabilidades em packages e bibliotecas de suas aplicações](https://www.youtube.com/watch?v=zna1gDpKOCo) <br>
 [Segurança em APIs REST: alguns projetos e iniciativas úteis para implementar Back-Ends mais seguros!](https://www.youtube.com/watch?v=aG5lEI57x_w&t=98s)<br>
 
+Siga para certificações [](https://github.com/Wanderson304/GSI-OWASP-Top-10-API/wiki/01-Certifica%C3%A7%C3%A3o) <br>
