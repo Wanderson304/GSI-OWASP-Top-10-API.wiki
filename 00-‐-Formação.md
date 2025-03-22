@@ -14,6 +14,7 @@ Associado a [Certificação](https://github.com/Wanderson304/GSI-OWASP-Top-10-AP
 02 - [OWASP API Security Top 10](https://www.youtube.com/watch?v=B2FVJdlthag) <br>
 03 - [Segurança em Aplicações WEB](https://www.udemy.com/course/seguranca-em-aplicacoes-web/) <br>
 04 - [Autenticação, testes e segurança em Node.js](https://cursos.alura.com.br/formacao-avancando-nodejs) <br>
+05 - [Certified Container Security Expert](https://www.practical-devsecops.com/certified-container-security-expert/) - Curso de segurança avançada em Containers<br>
 
 **Outros**
 
